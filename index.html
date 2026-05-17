@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dream - Rania Dwiputri</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Image -->
+    <div class="background"></div>
+    <div class="overlay"></div>
+    
+    <!-- Canvas for particles -->
+    <canvas id="particles"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <main class="presentation-container">
+        <!-- Slide 1: Title -->
+        <section class="slide active" id="slide-1">
+            <div class="glass-card tilt-element">
+                <h2 class="subtitle fade-up">English Assignment</h2>
+                <h1 class="title type-writer" data-text="My Biggest Dream"></h1>
+                <div class="divider"></div>
+                <p class="author fade-up delay-2">By <span class="highlight">Rania Dwiputri</span></p>
+                <div class="instruction pulse">Click anywhere to continue</div>
+            </div>
+        </section>
+
+        <!-- Slide 2: The Dream -->
+        <section class="slide" id="slide-2">
+            <div class="glass-card tilt-element">
+                <div class="icon-wrapper bounce"><span class="icon">🎬</span></div>
+                <h2 class="slide-title slide-in">International Movie Star</h2>
+                <p class="slide-text text-reveal">My ultimate dream is to become a renowned <span class="highlight">international movie star</span>. I want to capture hearts on the global stage, acting in blockbuster films, and be recognized and loved by everyone around the world.</p>
+            </div>
+        </section>
+
+        <!-- Slide 3: The Lifestyle -->
+        <section class="slide" id="slide-3">
+            <div class="glass-card tilt-element wide-card">
+                <div class="content-split">
+                    <div class="text-content">
+                        <div class="icon-wrapper spin"><span class="icon">🌅</span></div>
+                        <h2 class="slide-title slide-in">A Coastal Penthouse</h2>
+                        <p class="slide-text text-reveal">I imagine myself living in a breathtaking, high-tech <span class="highlight">penthouse</span> right by the pristine beach. Waking up to the sound of ocean waves, with the golden sunlight filling my luxurious home every single morning.</p>
+                    </div>
+                    <div class="image-content slide-in-right">
+                        <div class="image-frame">
+                            <img src="house.png" alt="White Luxury Penthouse" class="zoom-image">
+                            <div class="scanline"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Pets -->
+        <section class="slide" id="slide-4">
+            <div class="glass-card tilt-element interactive-area" id="pet-area">
+                <div class="icon-wrapper float"><span class="icon">🐾</span></div>
+                <h2 class="slide-title slide-in">Surrounded by Love</h2>
+                <p class="slide-text text-reveal">My penthouse won't just be for me. It will be a paradise for my many adorable <span class="highlight">pets</span>. Dogs and cats running freely, filling the immense space with joy, warmth, and unconditional love.</p>
+                <div class="instruction pulse" style="margin-top: 2rem;">Click here to spawn pets!</div>
+            </div>
+        </section>
+        
+        <!-- Slide 5: Conclusion -->
+        <section class="slide" id="slide-5">
+            <div class="glass-card tilt-element">
+                <div class="icon-wrapper pulse"><span class="icon">✨</span></div>
+                <h1 class="title glow-text">Thank You</h1>
+                <p class="slide-text fade-up delay-1">"The future belongs to those who believe in the beauty of their dreams."</p>
+                <p class="author fade-up delay-2">- Rania Dwiputri -</p>
+                <div class="instruction pulse" style="margin-top: 2rem;">Click to restart</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Slide Indicators -->
+    <div class="progress-container">
+        <div class="progress-dot active"></div>
+        <div class="progress-dot"></div>
+        <div class="progress-dot"></div>
+        <div class="progress-dot"></div>
+        <div class="progress-dot"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
